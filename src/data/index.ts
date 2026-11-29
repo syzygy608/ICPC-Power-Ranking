@@ -7,6 +7,7 @@ import contest3 from "./contests/japan-preliminary-2026.json";
 import contest4 from "./contests/vietnam-preliminary-2026.json";
 import contest5 from "./contests/seoul-regional-2026.json";
 import contest6 from "./contests/indonesia-preliminary-2026.json";
+import contest7 from "./contests/jakarta-regional-2026.json";
 const { contestFiles, ...config } = manifest;
 export default {
   ...config,
@@ -18,5 +19,6 @@ export default {
     contest4,
     contest5,
     contest6,
+    contest7,
   ],
 };

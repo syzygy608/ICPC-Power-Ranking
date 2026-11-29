@@ -22,7 +22,10 @@ import ContestScoreboard from "./ContestScoreboard";
 import Method from "./Method";
 import Schools from "./Schools";
 import Pagination, { usePagination } from "./Pagination";
-import { selectTaiwanHighlights } from "../shared/highlights";
+import {
+  isApacRegionalChampion,
+  selectTaiwanHighlights,
+} from "../shared/highlights";
 import { useDialogFocus } from "./useDialogFocus";
 const pages = [
   ["ranking", "chart", "戰力排行", "排行"],
@@ -99,7 +102,16 @@ export default function App() {
   const [aliasTo, setAliasTo] = useState("");
   const ranked = useMemo(() => rankTeams(data), [data]);
   const highlights = useMemo(() => selectTaiwanHighlights(ranked), [ranked]);
-  const highlightOrder = new Map(highlights.map((t, i) => [t.id, i + 1]));
+  const invited = highlights.filter(isApacRegionalChampion);
+  const predictions = highlights.slice(invited.length);
+  const highlightGroups = [
+    { List: "ul", label: "區域站冠軍受邀", teams: invited },
+    { List: "ol", label: "晉級預測", teams: predictions },
+  ] as const;
+  const highlightBadges = new Map([
+    ...invited.map((t) => [t.id, "區域站冠軍受邀"] as const),
+    ...predictions.map((t, i) => [t.id, `戰力預測 #${i + 1}`] as const),
+  ]);
   const regional = ranked
     .filter(
       (t) =>
@@ -386,8 +398,8 @@ export default function App() {
                 </div>
                 <details {...stylex.props(ranking.highlights)}>
                   <summary {...stylex.props(ui.summary)}>
-                    晉級亞太決賽看好名單 {highlights.length} / 10 隊 · 每校最多
-                    2 隊
+                    亞太決賽 · 冠軍受邀 {invited.length} 隊 · 晉級預測{" "}
+                    {predictions.length} / 10 隊
                   </summary>
                   <p
                     {...stylex.props(
@@ -396,31 +408,32 @@ export default function App() {
                       ranking.highlightHint,
                     )}
                   >
-                    依完整台灣戰力榜順序選取，超過校額就遞補下一隊；搜尋與篩選不改變名單。此為模型看好的晉級名單，非官方資格判定或經校準的機率。缺少學校者待確認後納入。
+                    奪冠學校只列受邀冠軍隊。另依台灣戰力榜預測 10 隊，未奪冠學校每校最多 2 隊。
                   </p>
-                  <ol {...stylex.props(ranking.highlightList)}>
-                    {highlights.map((t) => (
-                      <li {...stylex.props(ranking.highlightItem)} key={t.id}>
-                        <button
-                          {...stylex.props(
-                            ui.button,
-                            ui.textButton,
-                            tables.teamButton,
-                          )}
-                          onClick={() => setSelected(t.id)}
-                          title={t.team}
-                        >
-                          {t.team}
-                        </button>
-                        <small
-                          {...stylex.props(tables.cellSmall, tables.ellipsis)}
-                          title={t.affiliation}
-                        >
-                          {t.affiliation}
-                        </small>
-                      </li>
-                    ))}
-                  </ol>
+                  {highlightGroups.map(({ List, label, teams }) =>
+                    teams.length > 0 && (
+                      <List {...stylex.props(ranking.highlightList)} aria-label={label} key={label}>
+                        {teams.map((t) => (
+                          <li {...stylex.props(ranking.highlightItem)} key={t.id}>
+                            <button
+                              {...stylex.props(ui.button, ui.textButton, tables.teamButton)}
+                              onClick={() => setSelected(t.id)}
+                              title={t.team}
+                            >
+                              {t.team}
+                            </button>
+                            <small
+                              {...stylex.props(tables.cellSmall, tables.ellipsis)}
+                              title={t.affiliation}
+                            >
+                              {t.affiliation}
+                              {List === "ul" && " · 區域站冠軍受邀"}
+                            </small>
+                          </li>
+                        ))}
+                      </List>
+                    ),
+                  )}
                 </details>
                 <div {...stylex.props(tables.toolbar)}>
                   <label {...stylex.props(tables.search)}>
@@ -543,7 +556,7 @@ export default function App() {
                               tables.row,
                               mobileCards.row,
                               countryTint(t.country),
-                              highlightOrder.has(t.id) && tables.highlighted,
+                              highlightBadges.has(t.id) && tables.highlighted,
                             )}
                             role="row"
                             data-country={t.country}
@@ -584,14 +597,14 @@ export default function App() {
                                 >
                                   {t.team}
                                 </button>
-                                {highlightOrder.has(t.id) && (
+                                {highlightBadges.has(t.id) && (
                                   <span
                                     {...stylex.props(
                                       ranking.highlightBadge,
                                       ranking.mobileHighlightBadge,
                                     )}
                                   >
-                                    高機率晉級 #{highlightOrder.get(t.id)}
+                                    {highlightBadges.get(t.id)}
                                   </span>
                                 )}
                               </div>

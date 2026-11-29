@@ -451,6 +451,25 @@ describe("published data integrity", () => {
       4,
     );
   });
+  test("Jakarta keeps the official standings and joins all Taiwanese team histories", () => {
+    const contest = d.contests.find((c) => c.id === "jakarta-regional-2026")!;
+    expect(contest.status).toBe("final");
+    expect(contest.problemCount).toBe(14);
+    expect(contest.results).toHaveLength(80);
+    expect(contest.results[0]).toMatchObject({
+      team: "theseus_advantage",
+      affiliation: "國立臺灣大學",
+      apacRegionalChampion: true,
+      rank: 1,
+      solved: 8,
+      penalty: 738,
+    });
+    const taiwanTeams = rankTeams(d).filter(
+      (t) => t.country === "TW" && t.history.some((h) => h.contest === contest),
+    );
+    expect(taiwanTeams).toHaveLength(8);
+    expect(taiwanTeams.every((t) => t.history.length > 1)).toBe(true);
+  });
   test("Seoul team histories join preliminaries and Taiwanese records by school and country", () => {
     const ranked = rankTeams(d);
     for (const name of ["Tideology", "NYCU_FriedRice"]) {
@@ -580,10 +599,14 @@ describe("published data integrity", () => {
       ),
     ).toEqual([102, 62, 20, 28, 0, 8, 0, 8, 2, 19, 0, 0, 0, 1]);
   });
-  test("same team name combines TOPC and NCPC histories", () => {
+  test("YajuKingFlag combines Jakarta, TOPC and NCPC histories", () => {
     const yaju = rankTeams(d).find((t) => t.team === "YajuKingFlag")!;
-    expect(yaju.count).toBe(2);
-    expect(yaju.history.map((h) => h.result.solved)).toEqual([8, 10]);
+    expect(yaju.count).toBe(3);
+    expect(yaju.history.map((h) => [h.contest.id, h.result.solved])).toEqual([
+      ["jakarta-regional-2026", 8],
+      ["ncpc-2026-final", 8],
+      ["topc-2026", 10],
+    ]);
     expect(
       yaju.history.find((h) => h.contest.id === "topc-2026")!.score.dirty,
     ).toBe(0.1);

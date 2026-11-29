@@ -44,13 +44,18 @@ test("insufficient eligible schools return fewer teams, with no repeated teams",
     ]).map((t) => t.team),
   ).toEqual(["a", "b"]);
 });
-test("published watchlist selects ten without altering the full ranking", () => {
+test("published watchlist adds the invited champion to ten predictions", () => {
   const d = validateDataset(seed),
     ranked = rankTeams(d),
     before = ranked.map((t) => t.team),
     picks = selectTaiwanHighlights(ranked);
-  expect(picks).toHaveLength(10);
+  expect(picks).toHaveLength(11);
   expect(ranked.map((t) => t.team)).toEqual(before);
+  expect(picks[0].team).toBe("theseus_advantage");
+  expect(
+    picks.filter((t) => schoolKey(t.affiliation) === schoolKey("國立臺灣大學"))
+      .map((t) => t.team),
+  ).toEqual(["theseus_advantage"]);
   expect(ranked.length).toBe(
     new Set(
       d.contests.flatMap((c) =>

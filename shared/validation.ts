@@ -119,6 +119,7 @@ export function validateDataset(input: unknown): Dataset {
     if (c.difficulty !== null && !number(c.difficulty, 0.5, 2))
       fail("站點難度必須介於 0.5–2，或留空表示未校準");
     const names = new Set<string>();
+    let hasApacRegionalChampion = false;
     for (const r of c.results) {
       if (
         !text(r.team) ||
@@ -139,6 +140,15 @@ export function validateDataset(input: unknown): Dataset {
         !number(r.penalty, 0, 1e9)
       )
         fail(`隊伍成績格式錯誤：${key}`);
+      if (r.apacRegionalChampion !== undefined) {
+        if (
+          r.apacRegionalChampion !== true ||
+          r.solved === 0 ||
+          hasApacRegionalChampion
+        )
+          fail("每場比賽可標記一支有解題的亞太區域站冠軍隊伍");
+        hasApacRegionalChampion = true;
+      }
       if (
         !Array.isArray(r.problems) ||
         (r.problems.length !== 0 && r.problems.length !== c.problemCount)

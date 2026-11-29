@@ -1,26 +1,64 @@
-import { affiliationKey } from "./types";
+import { affiliationKey, type Contest, type Result } from "./types";
 export const schoolKey = (name: string) =>
   affiliationKey(name);
+
+type HighlightTeam = {
+  team: string;
+  affiliation: string;
+  country: string;
+  id?: string;
+  history?: readonly {
+    contest: Pick<Contest, "status">;
+    result: Pick<Result, "apacRegionalChampion">;
+  }[];
+};
+
+export function isApacRegionalChampion(team: HighlightTeam) {
+  return (
+    team.history?.some(
+      ({ contest, result }) =>
+        contest.status === "final" && result.apacRegionalChampion === true,
+    ) ?? false
+  );
+}
+
 // Input is the complete ranking, before any search, country or school display filter.
-export function selectTaiwanHighlights<
-  T extends { team: string; affiliation: string; country: string; id?: string },
->(ranked: T[], limit = 10, perSchool = 2): T[] {
-  const selected: T[] = [];
+export function selectTaiwanHighlights<T extends HighlightTeam>(
+  ranked: T[],
+  predictionLimit = 10,
+  perSchool = 2,
+): T[] {
+  const eligible = ranked.filter(
+    (team) => team.country === "TW" && schoolKey(team.affiliation),
+  );
+  const champions = eligible.filter(isApacRegionalChampion);
+  const championSchools = new Set(
+    champions.map((team) => schoolKey(team.affiliation)),
+  );
   const counts = new Map<string, number>();
   const teams = new Set<string>();
-  for (const team of ranked) {
-    if (selected.length >= limit) break;
+  const invited: T[] = [];
+  const predicted: T[] = [];
+
+  for (const team of champions) {
+    const id = team.id ?? team.team;
+    if (teams.has(id)) continue;
+    invited.push(team);
+    teams.add(id);
+  }
+  for (const team of eligible) {
+    if (predicted.length >= predictionLimit) break;
     const school = schoolKey(team.affiliation);
+    const id = team.id ?? team.team;
     if (
-      team.country !== "TW" ||
-      !school ||
-      teams.has(team.id ?? team.team) ||
+      championSchools.has(school) ||
+      teams.has(id) ||
       (counts.get(school) ?? 0) >= perSchool
     )
       continue;
-    selected.push(team);
-    teams.add(team.id ?? team.team);
+    predicted.push(team);
+    teams.add(id);
     counts.set(school, (counts.get(school) ?? 0) + 1);
   }
-  return selected;
+  return [...invited, ...predicted];
 }

@@ -79,11 +79,11 @@ export default function Method({
           Difficulty = mean_站(mean_場[Q × d / 2])
         </div>
         <h3 {...stylex.props(ui.subheading, panels.sectionTitle)}>
-          亞太決賽晉級看好名單
+          亞太決賽受邀與晉級預測
         </h3>
         <p {...stylex.props(ui.paragraph, panels.copy)}>
-          依完整台灣榜選出前 10 隊，每校最多 2
-          隊，超額往下遞補，搜尋與篩選不改變名單。「高機率晉級亞太決賽」代表模型看好的隊伍，並非經校準的晉級機率或官方資格判定。缺學校者待確認後才納入。
+          依亞太賽制 D1、D3(3)，區域站冠軍受邀，奪冠學校只列冠軍隊。另依完整台灣戰力榜預測最多 10 隊，
+          未奪冠學校每校上限 2 隊。搜尋與篩選只影響戰力榜的顯示。
         </p>
         <h3 {...stylex.props(ui.subheading, panels.sectionTitle)}>
           學校戰力指數

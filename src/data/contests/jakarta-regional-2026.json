@@ -1,0 +1,7533 @@
+{
+  "id": "jakarta-regional-2026",
+  "name": "2026 ICPC 雅加達區域賽",
+  "date": "2026-11-29",
+  "site": "印尼 · 雅加達",
+  "difficulty": 1.7,
+  "problemCount": 14,
+  "source": "https://competition.binus.ac.id/contest/public",
+  "status": "final",
+  "results": [
+    {
+      "team": "theseus_advantage",
+      "affiliation": "國立臺灣大學",
+      "country": "TW",
+      "rank": 1,
+      "solved": 8,
+      "penalty": 738,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 10
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 3,
+          "time": 167
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 29
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 128
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 2,
+          "time": 44
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 21
+        },
+        {
+          "label": "M",
+          "solved": true,
+          "attempts": 2,
+          "time": 177
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 1,
+          "time": 82
+        }
+      ],
+      "apacRegionalChampion": true
+    },
+    {
+      "team": "YajuKingFlag",
+      "affiliation": "國立臺灣大學",
+      "country": "TW",
+      "rank": 2,
+      "solved": 8,
+      "penalty": 954,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 7
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 172
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": true,
+          "attempts": 2,
+          "time": 261
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 30
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 3,
+          "time": 101
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 42
+        },
+        {
+          "label": "M",
+          "solved": true,
+          "attempts": 1,
+          "time": 213
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 1,
+          "time": 68
+        }
+      ]
+    },
+    {
+      "team": "Jobless",
+      "affiliation": "National University of Singapore",
+      "country": "SG",
+      "rank": 3,
+      "solved": 8,
+      "penalty": 1066,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 6
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": true,
+          "attempts": 2,
+          "time": 184
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 36
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 2,
+          "time": 290
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": true,
+          "attempts": 1,
+          "time": 117
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 3,
+          "time": 69
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 3,
+          "time": 136
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 2,
+          "time": 68
+        }
+      ]
+    },
+    {
+      "team": "MAAnsur",
+      "affiliation": "Nanyang Technological University",
+      "country": "SG",
+      "rank": 4,
+      "solved": 7,
+      "penalty": 1035,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 5
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 3,
+          "time": 228
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 34
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 1,
+          "time": 25
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 2,
+          "time": 108
+        },
+        {
+          "label": "M",
+          "solved": true,
+          "attempts": 11,
+          "time": 291
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 2,
+          "time": 64
+        }
+      ]
+    },
+    {
+      "team": "NEU. dd if=/dev/random of=/dev/sda",
+      "affiliation": "National Economics University",
+      "country": "VN",
+      "rank": 5,
+      "solved": 7,
+      "penalty": 1115,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 3,
+          "time": 194
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 8
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 3,
+          "time": 232
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 50
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 4,
+          "time": 237
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 112
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 4,
+          "time": 82
+        }
+      ]
+    },
+    {
+      "team": "nobook",
+      "affiliation": "國立臺灣大學",
+      "country": "TW",
+      "rank": 6,
+      "solved": 6,
+      "penalty": 433,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 7
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 2,
+          "time": 170
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 61
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 1,
+          "time": 87
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 42
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 1,
+          "time": 46
+        }
+      ]
+    },
+    {
+      "team": "HCMUS-Tranquillitatis",
+      "affiliation": "University of Science, VNU-HCM",
+      "country": "VN",
+      "rank": 7,
+      "solved": 6,
+      "penalty": 532,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 13
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 25
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 2,
+          "time": 39
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 50
+        },
+        {
+          "label": "M",
+          "solved": true,
+          "attempts": 1,
+          "time": 286
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 1,
+          "time": 99
+        }
+      ]
+    },
+    {
+      "team": "1 MiB",
+      "affiliation": "KAIST",
+      "country": "KR",
+      "rank": 8,
+      "solved": 6,
+      "penalty": 578,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 2,
+          "time": 7
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": true,
+          "attempts": 4,
+          "time": 256
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 32
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 3,
+          "time": 89
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 51
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 1,
+          "time": 23
+        }
+      ]
+    },
+    {
+      "team": "Afterlife",
+      "affiliation": "Pohang University of Science and Technology",
+      "country": "KR",
+      "rank": 9,
+      "solved": 6,
+      "penalty": 779,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 6
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 4,
+          "time": 265
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 8,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 17
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 3,
+          "time": 63
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 2,
+          "time": 132
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 5,
+          "time": 96
+        }
+      ]
+    },
+    {
+      "team": "lembut is gonna win the game",
+      "affiliation": "BINUS University",
+      "country": "ID",
+      "rank": 10,
+      "solved": 5,
+      "penalty": 480,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 5
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 45
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 2,
+          "time": 135
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 160
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 1,
+          "time": 95
+        }
+      ]
+    },
+    {
+      "team": "PTIT. Battle Cats",
+      "affiliation": "Posts and Telecommunications Institute of Technology, HN",
+      "country": "VN",
+      "rank": 11,
+      "solved": 5,
+      "penalty": 511,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 10
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 41
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 3,
+          "time": 98
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 4,
+          "time": 85
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 2,
+          "time": 137
+        }
+      ]
+    },
+    {
+      "team": "sesselesu!",
+      "affiliation": "Nanyang Technological University",
+      "country": "SG",
+      "rank": 12,
+      "solved": 5,
+      "penalty": 513,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 2,
+          "time": 15
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 46
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 2,
+          "time": 88
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 5,
+          "time": 55
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 2,
+          "time": 149
+        }
+      ]
+    },
+    {
+      "team": "NYCU_unbeLEAFable",
+      "affiliation": "國立陽明交通大學",
+      "country": "TW",
+      "rank": 13,
+      "solved": 5,
+      "penalty": 579,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 4
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 29
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 1,
+          "time": 167
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 3,
+          "time": 73
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 2,
+          "time": 226
+        }
+      ]
+    },
+    {
+      "team": "3637",
+      "affiliation": "National University of Singapore",
+      "country": "SG",
+      "rank": 14,
+      "solved": 5,
+      "penalty": 583,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 7
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 29
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 3,
+          "time": 75
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 3,
+          "time": 191
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 5,
+          "time": 121
+        }
+      ]
+    },
+    {
+      "team": "HyeonWooJin",
+      "affiliation": "Hanyang University",
+      "country": "KR",
+      "rank": 15,
+      "solved": 5,
+      "penalty": 640,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 9
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 61
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 4,
+          "time": 188
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 2,
+          "time": 183
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 2,
+          "time": 99
+        }
+      ]
+    },
+    {
+      "team": "NightCodingKnightUnited",
+      "affiliation": "國立成功大學",
+      "country": "TW",
+      "rank": 16,
+      "solved": 5,
+      "penalty": 738,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 9
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 72
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 1,
+          "time": 218
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 150
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 3,
+          "time": 249
+        }
+      ]
+    },
+    {
+      "team": "forced to be dash space dash asterisk",
+      "affiliation": "Chulalongkorn University",
+      "country": "TH",
+      "rank": 17,
+      "solved": 5,
+      "penalty": 963,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 2,
+          "time": 10
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 42
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 10,
+          "time": 210
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 5,
+          "time": 251
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 14,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 1,
+          "time": 170
+        }
+      ]
+    },
+    {
+      "team": "HCMUS-StarterTrio",
+      "affiliation": "University of Science, VNU-HCM",
+      "country": "VN",
+      "rank": 18,
+      "solved": 5,
+      "penalty": 977,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 11
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 49
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 7,
+          "time": 252
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 4,
+          "time": 244
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 3,
+          "time": 181
+        }
+      ]
+    },
+    {
+      "team": "VinEnsure",
+      "affiliation": "VinUniversity",
+      "country": "VN",
+      "rank": 19,
+      "solved": 4,
+      "penalty": 330,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 12
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 68
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 1,
+          "time": 92
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 2,
+          "time": 138
+        }
+      ]
+    },
+    {
+      "team": "linh",
+      "affiliation": "National University of Singapore",
+      "country": "SG",
+      "rank": 20,
+      "solved": 4,
+      "penalty": 346,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 6
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 33
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 4,
+          "time": 188
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 59
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "pingin sejago GPT",
+      "affiliation": "Universitas Indonesia",
+      "country": "ID",
+      "rank": 21,
+      "solved": 4,
+      "penalty": 349,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 8
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 42
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 2,
+          "time": 95
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 2,
+          "time": 164
+        }
+      ]
+    },
+    {
+      "team": "BKDN.Fortunati",
+      "affiliation": "University of Science and Technology - The University of Danang",
+      "country": "VN",
+      "rank": 22,
+      "solved": 4,
+      "penalty": 354,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 13
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 61
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 2,
+          "time": 105
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 155
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 10,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Absolute Cinema.mkv",
+      "affiliation": "BINUS University",
+      "country": "ID",
+      "rank": 23,
+      "solved": 4,
+      "penalty": 373,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 9
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 3,
+          "time": 25
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 1,
+          "time": 88
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 3,
+          "time": 171
+        }
+      ]
+    },
+    {
+      "team": "MamaCoco",
+      "affiliation": "Universitas Indonesia",
+      "country": "ID",
+      "rank": 24,
+      "solved": 4,
+      "penalty": 417,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 7
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 20
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 4,
+          "time": 115
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 5,
+          "time": 135
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "day 1 masuk icc",
+      "affiliation": "Universitas Hasanuddin",
+      "country": "ID",
+      "rank": 25,
+      "solved": 4,
+      "penalty": 561,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 9
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 4,
+          "time": 58
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 3,
+          "time": 155
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 5,
+          "time": 159
+        }
+      ]
+    },
+    {
+      "team": "cheese_cake",
+      "affiliation": "國立成功大學",
+      "country": "TW",
+      "rank": 26,
+      "solved": 4,
+      "penalty": 593,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 7
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 34
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 8,
+          "time": 248
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 3,
+          "time": 124
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "67",
+      "affiliation": "Institut Teknologi Bandung",
+      "country": "ID",
+      "rank": 27,
+      "solved": 4,
+      "penalty": 623,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 14
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 75
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 3,
+          "time": 176
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 12,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 5,
+          "time": 238
+        }
+      ]
+    },
+    {
+      "team": "4.5 ★★★★⯪ (777☘ reviews) ☺",
+      "affiliation": "Singapore University of Technology and Design",
+      "country": "SG",
+      "rank": 28,
+      "solved": 4,
+      "penalty": 681,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 11
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 52
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 5,
+          "time": 232
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 2,
+          "time": 286
+        }
+      ]
+    },
+    {
+      "team": "Dont Die Yet",
+      "affiliation": "Sogang University",
+      "country": "KR",
+      "rank": 29,
+      "solved": 4,
+      "penalty": 713,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 10
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 29
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 1,
+          "time": 175
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 12,
+          "time": 279
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "diajak kak zaky ikut inc icpc",
+      "affiliation": "Institut Teknologi Bandung",
+      "country": "ID",
+      "rank": 30,
+      "solved": 4,
+      "penalty": 758,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 13
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 3,
+          "time": 156
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 2,
+          "time": 177
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 4,
+          "time": 292
+        }
+      ]
+    },
+    {
+      "team": "TriTrieTree",
+      "affiliation": "Institut Teknologi Bandung",
+      "country": "ID",
+      "rank": 31,
+      "solved": 4,
+      "penalty": 816,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 2,
+          "time": 37
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 6,
+          "time": 289
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 120
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 10,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 2,
+          "time": 210
+        }
+      ]
+    },
+    {
+      "team": "saya akan lawan",
+      "affiliation": "Institut Teknologi Sepuluh Nopember",
+      "country": "ID",
+      "rank": 32,
+      "solved": 3,
+      "penalty": 253,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 9
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 41
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 3,
+          "time": 163
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Stars Compiled",
+      "affiliation": "Nanyang Technological University",
+      "country": "SG",
+      "rank": 33,
+      "solved": 3,
+      "penalty": 260,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 13
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 50
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 2,
+          "time": 177
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 7,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "mamaa, pengen masuk APAC",
+      "affiliation": "BINUS University",
+      "country": "ID",
+      "rank": 34,
+      "solved": 3,
+      "penalty": 301,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 12
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 59
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 3,
+          "time": 190
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "DoaAyahRestuIbu",
+      "affiliation": "Institut Teknologi Bandung",
+      "country": "ID",
+      "rank": 35,
+      "solved": 3,
+      "penalty": 323,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 13
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 55
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 13,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 2,
+          "time": 235
+        }
+      ]
+    },
+    {
+      "team": "PTIT. The Last Error",
+      "affiliation": "Posts and Telecommunications Institute of Technology, HN",
+      "country": "VN",
+      "rank": 36,
+      "solved": 3,
+      "penalty": 351,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 10
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 54
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": true,
+          "attempts": 7,
+          "time": 167
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "bismillah aja dulu",
+      "affiliation": "Institut Teknologi Bandung",
+      "country": "ID",
+      "rank": 37,
+      "solved": 3,
+      "penalty": 364,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 17
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 95
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 2,
+          "time": 212
+        }
+      ]
+    },
+    {
+      "team": "DreamingNoBubble",
+      "affiliation": "國立清華大學",
+      "country": "TW",
+      "rank": 38,
+      "solved": 3,
+      "penalty": 374,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 18
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 70
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 3,
+          "time": 226
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "FPTU Context Window Overflow",
+      "affiliation": "FPT University",
+      "country": "VN",
+      "rank": 39,
+      "solved": 3,
+      "penalty": 379,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 15
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 4,
+          "time": 113
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 1,
+          "time": 191
+        }
+      ]
+    },
+    {
+      "team": "Ah Papoy Lah",
+      "affiliation": "Universitas Indonesia",
+      "country": "ID",
+      "rank": 40,
+      "solved": 3,
+      "penalty": 439,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 2,
+          "time": 18
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 71
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 5,
+          "time": 250
+        }
+      ]
+    },
+    {
+      "team": "HCMUT Penguinness",
+      "affiliation": "Ho Chi Minh City University of Technology",
+      "country": "VN",
+      "rank": 41,
+      "solved": 3,
+      "penalty": 467,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 12
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 68
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 6,
+          "time": 267
+        }
+      ]
+    },
+    {
+      "team": "New CP Leak",
+      "affiliation": "BINUS University",
+      "country": "ID",
+      "rank": 42,
+      "solved": 3,
+      "penalty": 537,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 14
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 136
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 10,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": true,
+          "attempts": 5,
+          "time": 287
+        }
+      ]
+    },
+    {
+      "team": "aku sih yes",
+      "affiliation": "Universitas Indonesia",
+      "country": "ID",
+      "rank": 43,
+      "solved": 2,
+      "penalty": 72,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 15
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 57
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "FPTU Algorillas",
+      "affiliation": "FPT University",
+      "country": "VN",
+      "rank": 44,
+      "solved": 2,
+      "penalty": 81,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 13
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 68
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 11,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "where the party at? (tribute to bg Vanes btw)",
+      "affiliation": "Universitas Tanjungpura",
+      "country": "ID",
+      "rank": 45,
+      "solved": 2,
+      "penalty": 83,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 18
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 65
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "when yh bisa wf",
+      "affiliation": "Universitas Indonesia",
+      "country": "ID",
+      "rank": 46,
+      "solved": 2,
+      "penalty": 85,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 17
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 48
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 8,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "No_AC_No_Home",
+      "affiliation": "國立臺灣海洋大學",
+      "country": "TW",
+      "rank": 47,
+      "solved": 2,
+      "penalty": 86,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 10
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 56
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "trieHard",
+      "affiliation": "Institut Teknologi Bandung",
+      "country": "ID",
+      "rank": 48,
+      "solved": 2,
+      "penalty": 97,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 2,
+          "time": 18
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 59
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Looking for FS",
+      "affiliation": "Universitas Gadjah Mada",
+      "country": "ID",
+      "rank": 49,
+      "solved": 2,
+      "penalty": 99,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 15
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 64
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "paha babi",
+      "affiliation": "BINUS University",
+      "country": "ID",
+      "rank": 50,
+      "solved": 2,
+      "penalty": 100,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 17
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 83
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Bersama Michael membangun negeri",
+      "affiliation": "Universitas Indonesia",
+      "country": "ID",
+      "rank": 51,
+      "solved": 2,
+      "penalty": 105,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 15
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 70
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "KAPAL KARGO BANYUWANGI",
+      "affiliation": "BINUS University",
+      "country": "ID",
+      "rank": 52,
+      "solved": 2,
+      "penalty": 108,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 14
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 74
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "javACisKEY",
+      "affiliation": "Universitas Indonesia",
+      "country": "ID",
+      "rank": 53,
+      "solved": 2,
+      "penalty": 116,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 2,
+          "time": 17
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 59
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "2peak1larp",
+      "affiliation": "Universitas Tanjungpura",
+      "country": "ID",
+      "rank": 54,
+      "solved": 2,
+      "penalty": 122,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 20
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 82
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 15,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "AVG RAREFISH SPEAKER",
+      "affiliation": "Universitas Indonesia",
+      "country": "ID",
+      "rank": 55,
+      "solved": 2,
+      "penalty": 124,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 2,
+          "time": 17
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 67
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 7,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "1e6+7",
+      "affiliation": "Politeknik Negeri Bandung",
+      "country": "ID",
+      "rank": 56,
+      "solved": 2,
+      "penalty": 140,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 18
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 102
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Nasi cumi hitam madura pak kris",
+      "affiliation": "BINUS University",
+      "country": "ID",
+      "rank": 57,
+      "solved": 2,
+      "penalty": 150,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 17
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 3,
+          "time": 93
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Automemoir",
+      "affiliation": "Institut Teknologi Bandung",
+      "country": "ID",
+      "rank": 58,
+      "solved": 2,
+      "penalty": 161,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 14
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 147
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Kami Takut Sama Penghuni Leaderboard",
+      "affiliation": "Universitas Indonesia",
+      "country": "ID",
+      "rank": 59,
+      "solved": 2,
+      "penalty": 163,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 3,
+          "time": 18
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 105
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 11,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "GK",
+      "affiliation": "Institut Teknologi Bandung",
+      "country": "ID",
+      "rank": 60,
+      "solved": 2,
+      "penalty": 163,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 34
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 109
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "El When Yh",
+      "affiliation": "Universitas Indonesia",
+      "country": "ID",
+      "rank": 61,
+      "solved": 2,
+      "penalty": 177,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 50
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 3,
+          "time": 87
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Cap(e)ybara",
+      "affiliation": "Parahyangan University",
+      "country": "ID",
+      "rank": 62,
+      "solved": 2,
+      "penalty": 187,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 20
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 3,
+          "time": 127
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 11,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "WAduh TLEdor, high coRTEsol, MLEdak",
+      "affiliation": "Universitas Indonesia",
+      "country": "ID",
+      "rank": 63,
+      "solved": 2,
+      "penalty": 195,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 31
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 3,
+          "time": 124
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "MEOWing",
+      "affiliation": "Brawijaya University",
+      "country": "ID",
+      "rank": 64,
+      "solved": 2,
+      "penalty": 199,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 16
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 3,
+          "time": 143
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "fortinaiti ila babaji",
+      "affiliation": "BINUS University",
+      "country": "ID",
+      "rank": 65,
+      "solved": 2,
+      "penalty": 212,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 2,
+          "time": 40
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 132
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Nasi Padang Lauk Rendang",
+      "affiliation": "Universitas Diponegoro",
+      "country": "ID",
+      "rank": 66,
+      "solved": 2,
+      "penalty": 248,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 18
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 4,
+          "time": 170
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Universitas IPB (UI)",
+      "affiliation": "Institut Pertanian Bogor",
+      "country": "ID",
+      "rank": 67,
+      "solved": 2,
+      "penalty": 310,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 28
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 282
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Crispy MSG",
+      "affiliation": "Institut Teknologi Bandung",
+      "country": "ID",
+      "rank": 68,
+      "solved": 2,
+      "penalty": 311,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 2,
+          "time": 20
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 4,
+          "time": 211
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "nasi ayam gratis aku",
+      "affiliation": "Sam Ratulangi University",
+      "country": "ID",
+      "rank": 69,
+      "solved": 2,
+      "penalty": 316,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 21
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 7,
+          "time": 175
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "while (!accepted) { cry(); submit(); blame(teammate); }",
+      "affiliation": "Universitas Mikroskil",
+      "country": "ID",
+      "rank": 70,
+      "solved": 2,
+      "penalty": 356,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 26
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 3,
+          "time": 290
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Eagle 2",
+      "affiliation": "Universitas Pelita Harapan",
+      "country": "ID",
+      "rank": 71,
+      "solved": 2,
+      "penalty": 391,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 4,
+          "time": 30
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 107,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 8,
+          "time": 161
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 7,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "DFS",
+      "affiliation": "Institut Teknologi Sepuluh Nopember",
+      "country": "ID",
+      "rank": 72,
+      "solved": 1,
+      "penalty": 17,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 17
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "pejuang travel hari rabu",
+      "affiliation": "Institut Teknologi Bandung",
+      "country": "ID",
+      "rank": 73,
+      "solved": 1,
+      "penalty": 24,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 24
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Git Gud",
+      "affiliation": "University of Padjadjaran",
+      "country": "ID",
+      "rank": 74,
+      "solved": 1,
+      "penalty": 27,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 27
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Mie Ayam Euler",
+      "affiliation": "BINUS University",
+      "country": "ID",
+      "rank": 74,
+      "solved": 1,
+      "penalty": 27,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 27
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "sehari dihidup",
+      "affiliation": "Institut Teknologi Bandung",
+      "country": "ID",
+      "rank": 76,
+      "solved": 1,
+      "penalty": 28,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 28
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "ShockCode",
+      "affiliation": "Parahyangan University",
+      "country": "ID",
+      "rank": 77,
+      "solved": 1,
+      "penalty": 54,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 54
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Pemula (pemain udah lama)",
+      "affiliation": "Universitas Pendidikan Indonesia",
+      "country": "ID",
+      "rank": 78,
+      "solved": 1,
+      "penalty": 90,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 3,
+          "time": 50
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Hopeless",
+      "affiliation": "Institut Teknologi Bandung",
+      "country": "ID",
+      "rank": 79,
+      "solved": 1,
+      "penalty": 101,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 2,
+          "time": 81
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Anchovy",
+      "affiliation": "BINUS University",
+      "country": "ID",
+      "rank": 80,
+      "solved": 0,
+      "penalty": 0,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "N",
+          "solved": false,
+          "attempts": 11,
+          "time": null
+        }
+      ]
+    }
+  ]
+}

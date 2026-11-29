@@ -32,6 +32,7 @@ bun run preview
 | [2026 ICPC 越南國家初賽（University）](https://icpc.vnoi.info/contest/icpc26_na/ranking/?tags=University) | 2026-11-08 | 265  | 13   | 最終 |
 | [2026 ICPC 首爾區域賽](https://static.icpckorea.net/2026/regional/scoreboard/)                            | 2026-11-14 | 81   | 13   | 最終 |
 | [2026 ICPC 印尼預賽（INC）](https://competition.binus.ac.id/inc/2026/)                                    | 2026-10-25 | 90   | 12   | 最終 |
+| [2026 ICPC 雅加達區域賽](https://competition.binus.ac.id/contest/public)                                  | 2026-11-29 | 80   | 14   | 最終 |
 
 TOPC 採用指定的 Wayback 快照；雖然來源頁面仍顯示 preliminary，依專案擁有者指定視為最終成績。保留完整 178 隊、逐題 AC / 嘗試次數 / 時間，AC 總數為 635；每題 AC 數和所有隊伍的 20 分鐘罰時均已核對。學校英譯統一為中文，不自行合併標點或拼法不同的隊名。
 
@@ -61,7 +62,7 @@ bun run import-scoreboard ./topc.html \
 
 ## 正式資料拆檔
 
-目前共 7 場、1294 筆隊伍成績。正式資料按比賽存放在 `src/data/contests/`，避免每次更新都編輯大型的單一 JSON。`src/data/rankings.json` 僅保存共用設定、別名、國別及 `contestFiles` 清單；`index.ts` 由指令自動產生，供網站與測試共用。這是原始資料的組織方式調整，仍在網站啟動時載入全部比賽，不是按需下載。
+目前共 8 場、1374 筆隊伍成績。正式資料按比賽存放在 `src/data/contests/`，避免每次更新都編輯大型的單一 JSON。`src/data/rankings.json` 僅保存共用設定、別名、國別及 `contestFiles` 清單；`index.ts` 由指令自動產生，供網站與測試共用。這是原始資料的組織方式調整，仍在網站啟動時載入全部比賽，不是按需下載。
 
 瀏覽器的匯入／匯出格式仍是單一完整 Dataset JSON，不受拆檔影響。**請勿直接以匯出的備份覆蓋拆檔清單**，改用：
 
@@ -82,6 +83,8 @@ bun run publish-data ./rankings.json
 印尼預賽採用 INC 2026 官方最終榜。原始榜單 General 85 隊、Supplementary 628 隊；依指定範圍只保留全部 General 85 隊與 Supplementary 前五名，共 90 隊、22 校、12 題。其餘 Supplementary 623 隊不寫入資料、不建立省略列，也不參與本站戰力百分位計算。兩組是同場同題，合併為一場比賽；每隊 `sourceGroup` 保留原分組，`rank` 保留組內名次，記分板會顯示分組，避免將兩組的第 1 名混淆。
 
 Supplementary 保留 `pejuang travel hari rabu`、`Anchovy`、`Hopeless`、`sehari dihidup`、`Bersama Michael membangun negeri`。總 AC 368，各題 AC 數 `[88, 65, 0, 56, 10, 10, 35, 0, 23, 1, 17, 63]`，所有隊伍的 20 分鐘罰時均核對。難度係數先以 `1.00` 作為與 TOPC 相同的中性基準，屬保守人工設定，不宣稱兩場題目難度相同，也不因 Supplementary 只留前五而提高權重。這是印尼國內預賽，並非雅加達區域賽。
+
+雅加達區域賽收錄 BINUS 官方最終榜的 80 隊、37 校、14 題，共 258 次 AC。台灣 8 隊的學校名稱沿用現有中文名稱，銜接各隊的既有戰績。逐隊核對 20 分鐘罰時。雅加達區域賽獨立計入戰力，站點難度留空（未校準）。
 
 ## 排行榜分頁
 
@@ -160,11 +163,11 @@ Difficulty = mean_站(mean_場[Q × difficulty / 2])
 
 日期僅用於紀錄及最新隊伍資訊判定，不做時間衰減。
 
-### 亞太決賽晉級看好名單
+### 亞太決賽受邀與晉級預測
 
-依完整台灣戰力榜由高至低選出 **10 隊，每校最多 2 隊**，超過校額就遞補下一隊。不足時顯示實際隊數，不重複湊額；無學校資料者待確認後才納入。搜尋與國別／學校篩選不改變這份名單，所有隊伍仍保留原排行。
+依亞太賽制 D1 與 D3(3)，區域站冠軍受邀，奪冠學校只列冠軍隊。另依完整台灣戰力榜選出 **10 支預測隊伍**，未奪冠學校每校最多 2 隊。無學校資料者待確認後納入，候選不足時顯示實際隊數。搜尋與篩選只影響戰力榜的顯示。[亞太賽制 2026–2027](https://icpc.jp/apac/2026-27/rulenew/)
 
-標記「高機率晉級亞太決賽」代表此模型看好的隊伍，不是經歷史資料校準的機率，也不是官方資格判定。
+單場 JSON 可在官方區域站冠軍的成績加上 `apacRegionalChampion: true`。名單依已標記為 `final` 的區域站成績認定受邀隊伍。
 
 ### 學校戰力指數排名
 
@@ -226,7 +229,7 @@ Difficulty = mean_站(mean_場[Q × difficulty / 2])
 - `shared/ranking.ts`：賽場表現、多站穩定度、站點難度與隊伍戰力。
 - `shared/schools.ts`：各校最強六隊、平均與極值加權及學校排名。
 - `src/Schools.tsx`：學校戰力榜、搜尋與主力隊伍明細入口。
-- `shared/highlights.ts`：台灣 10 隊、每校最多 2 隊的晉級看好名單。
+- `shared/highlights.ts`：台灣區域站冠軍受邀隊伍及另選 10 隊的晉級預測。
 - `shared/validation.ts`：資料、重複隊名、別名循環與參數驗證。
 - `scripts/import-scoreboard.ts`：選用的本機 CLI。
 - `tests/`：解析、評分、重複匯入及正式資料一致性測試。

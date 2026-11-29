@@ -10,6 +10,8 @@ export interface Result {
   team: string;
   /** Original scoreboard division; rank remains the official division rank. */
   sourceGroup?: string;
+  /** Official winner eligible for an Asia Pacific Championship invitation. */
+  apacRegionalChampion?: true;
   affiliation: string;
   country: Country;
   rank: number;
