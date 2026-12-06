@@ -1,0 +1,5381 @@
+{
+  "id": "yokohama-regional-2026",
+  "name": "2026 ICPC 橫濱區域賽",
+  "date": "2026-12-06",
+  "site": "日本 · 橫濱",
+  "difficulty": 1.65,
+  "problemCount": 13,
+  "source": "https://icpcsec.firebaseapp.com/standings/",
+  "status": "final",
+  "results": [
+    {
+      "team": "yawn at the top",
+      "affiliation": "The University of Osaka",
+      "country": "JP",
+      "rank": 1,
+      "solved": 10,
+      "penalty": 1298,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 3,
+          "time": 206
+        },
+        {
+          "label": "B",
+          "solved": true,
+          "attempts": 1,
+          "time": 244
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 14
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 1,
+          "time": 113
+        },
+        {
+          "label": "E",
+          "solved": true,
+          "attempts": 2,
+          "time": 176
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 63
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 17
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 2,
+          "time": 208
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 47
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 110
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        }
+      ],
+      "apacRegionalChampion": true
+    },
+    {
+      "team": "bogosort",
+      "affiliation": "Kyoto University",
+      "country": "JP",
+      "rank": 2,
+      "solved": 10,
+      "penalty": 1327,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 75
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 16
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 2,
+          "time": 151
+        },
+        {
+          "label": "E",
+          "solved": true,
+          "attempts": 1,
+          "time": 260
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 103
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 13
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 226
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 24
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 141
+        },
+        {
+          "label": "M",
+          "solved": true,
+          "attempts": 1,
+          "time": 298
+        }
+      ]
+    },
+    {
+      "team": "polyrhythm",
+      "affiliation": "Kyoto University",
+      "country": "JP",
+      "rank": 3,
+      "solved": 10,
+      "penalty": 1378,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 78
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 14
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 1,
+          "time": 169
+        },
+        {
+          "label": "E",
+          "solved": true,
+          "attempts": 3,
+          "time": 242
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 107
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 10
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 204
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 25
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 3,
+          "time": 176
+        },
+        {
+          "label": "M",
+          "solved": true,
+          "attempts": 1,
+          "time": 273
+        }
+      ]
+    },
+    {
+      "team": "Phantasm",
+      "affiliation": "Institute of Science Tokyo",
+      "country": "JP",
+      "rank": 4,
+      "solved": 9,
+      "penalty": 1110,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 3,
+          "time": 79
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 12
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 1,
+          "time": 122
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 110
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 11
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 187
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 17
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 5,
+          "time": 212
+        },
+        {
+          "label": "M",
+          "solved": true,
+          "attempts": 1,
+          "time": 240
+        }
+      ]
+    },
+    {
+      "team": "u_u ..zZZ",
+      "affiliation": "The University of Tokyo",
+      "country": "JP",
+      "rank": 5,
+      "solved": 9,
+      "penalty": 1110,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 89
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 30
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 3,
+          "time": 136
+        },
+        {
+          "label": "E",
+          "solved": true,
+          "attempts": 2,
+          "time": 295
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 161
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 10
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 185
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 15
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 2,
+          "time": 89
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "CCXX",
+      "affiliation": "The University of Tokyo",
+      "country": "JP",
+      "rank": 6,
+      "solved": 9,
+      "penalty": 1211,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 2,
+          "time": 119
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 2,
+          "time": 19
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 2,
+          "time": 273
+        },
+        {
+          "label": "E",
+          "solved": true,
+          "attempts": 2,
+          "time": 264
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 70
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 8
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 193
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 27
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 138
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Chronus",
+      "affiliation": "Institute of Science Tokyo",
+      "country": "JP",
+      "rank": 7,
+      "solved": 9,
+      "penalty": 1282,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 2,
+          "time": 81
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 2,
+          "time": 35
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 1,
+          "time": 129
+        },
+        {
+          "label": "E",
+          "solved": true,
+          "attempts": 2,
+          "time": 279
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 207
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 13
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 201
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 65
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 3,
+          "time": 132
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Rinshan Solution",
+      "affiliation": "Keio University",
+      "country": "JP",
+      "rank": 8,
+      "solved": 9,
+      "penalty": 1322,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 2,
+          "time": 59
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 8
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 2,
+          "time": 181
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 8,
+          "time": 258
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 13
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 119
+        },
+        {
+          "label": "I",
+          "solved": true,
+          "attempts": 4,
+          "time": 297
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 6
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 141
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "StaticTopYutaka",
+      "affiliation": "University of Aizu",
+      "country": "JP",
+      "rank": 9,
+      "solved": 8,
+      "penalty": 1031,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 79
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 58
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 2,
+          "time": 235
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 123
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 19
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 223
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 45
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 2,
+          "time": 189
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Leafy_Green",
+      "affiliation": "國立臺灣大學",
+      "country": "TW",
+      "rank": 10,
+      "solved": 8,
+      "penalty": 1096,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 117
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 11
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 1,
+          "time": 235
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 208
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 8
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 161
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 22
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 2,
+          "time": 294
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "kokuu",
+      "affiliation": "Institute of Science Tokyo",
+      "country": "JP",
+      "rank": 11,
+      "solved": 8,
+      "penalty": 1168,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 120
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 22
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 3,
+          "time": 225
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 3,
+          "time": 145
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 7
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 216
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 26
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 3,
+          "time": 287
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "u i a i u i a i u i a",
+      "affiliation": "National University of Singapore",
+      "country": "SG",
+      "rank": 12,
+      "solved": 8,
+      "penalty": 1378,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 4,
+          "time": 94
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 17
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 7,
+          "time": 291
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 7,
+          "time": 199
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 9
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 241
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 35
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 172
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Reboot Ssal Game",
+      "affiliation": "Yonsei University",
+      "country": "KR",
+      "rank": 13,
+      "solved": 7,
+      "penalty": 816,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 78
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 23
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 121
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 2,
+          "time": 15
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 204
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 32
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 4,
+          "time": 243
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "sesselesu!",
+      "affiliation": "Nanyang Technological University",
+      "country": "SG",
+      "rank": 14,
+      "solved": 7,
+      "penalty": 880,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 87
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 10
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 3,
+          "time": 242
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 171
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 14
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 294
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 22
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "I73r",
+      "affiliation": "University of Tsukuba",
+      "country": "JP",
+      "rank": 15,
+      "solved": 7,
+      "penalty": 984,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 79
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 25
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 2,
+          "time": 277
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 245
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 10
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 97
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 2,
+          "time": 191
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Factorial of Sigma",
+      "affiliation": "Waseda University",
+      "country": "JP",
+      "rank": 16,
+      "solved": 7,
+      "penalty": 1006,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 166
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 41
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 12,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 188
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 20
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 255
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 3,
+          "time": 99
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 1,
+          "time": 197
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "winter_HPK",
+      "affiliation": "Hokkaido University",
+      "country": "JP",
+      "rank": 17,
+      "solved": 7,
+      "penalty": 1103,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 82
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 29
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 3,
+          "time": 254
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 4,
+          "time": 233
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 9
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 3,
+          "time": 298
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 38
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "RecEight",
+      "affiliation": "The University of Tokyo",
+      "country": "JP",
+      "rank": 18,
+      "solved": 6,
+      "penalty": 553,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 92
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 21
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 17,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 123
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 11
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 201
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 3,
+          "time": 65
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Informatical_KU_B-flow",
+      "affiliation": "Kyoto University",
+      "country": "JP",
+      "rank": 19,
+      "solved": 6,
+      "penalty": 577,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 129
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 19
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 208
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 9
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 37
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 2,
+          "time": 115
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "NUralNetwork",
+      "affiliation": "Nagoya University",
+      "country": "JP",
+      "rank": 20,
+      "solved": 6,
+      "penalty": 639,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 84
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 13
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 165
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 21
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 41
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 2,
+          "time": 295
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Blue Moon",
+      "affiliation": "The University of Osaka",
+      "country": "JP",
+      "rank": 21,
+      "solved": 6,
+      "penalty": 676,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 102
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 23
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 3,
+          "time": 177
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 9
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 54
+        },
+        {
+          "label": "L",
+          "solved": true,
+          "attempts": 2,
+          "time": 231
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "the stress republic",
+      "affiliation": "Nanyang Technological University",
+      "country": "SG",
+      "rank": 22,
+      "solved": 5,
+      "penalty": 351,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 45
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 25
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 2,
+          "time": 11
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 2,
+          "time": 129
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 3,
+          "time": 61
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "zer0shiki",
+      "affiliation": "Institute of Science Tokyo",
+      "country": "JP",
+      "rank": 23,
+      "solved": 5,
+      "penalty": 485,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 47
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 50
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 6,
+          "time": 216
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 13
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 59
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "NYCU_DynamicSegTree",
+      "affiliation": "國立陽明交通大學",
+      "country": "TW",
+      "rank": 24,
+      "solved": 5,
+      "penalty": 517,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 49
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 28
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 1,
+          "time": 190
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 20
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 4,
+          "time": 170
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "NYCU_CartesianTree3",
+      "affiliation": "國立陽明交通大學",
+      "country": "TW",
+      "rank": 25,
+      "solved": 5,
+      "penalty": 530,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 2,
+          "time": 152
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 16
+        },
+        {
+          "label": "D",
+          "solved": true,
+          "attempts": 2,
+          "time": 266
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 5
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 31
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Nordseestrasse",
+      "affiliation": "Hokkaido University",
+      "country": "JP",
+      "rank": 26,
+      "solved": 5,
+      "penalty": 533,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 130
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 24
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 16
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 1,
+          "time": 269
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 74
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "GU",
+      "affiliation": "Gifu University",
+      "country": "JP",
+      "rank": 27,
+      "solved": 5,
+      "penalty": 554,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 127
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 35
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 17
+        },
+        {
+          "label": "H",
+          "solved": true,
+          "attempts": 3,
+          "time": 248
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 67
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Inner Agent 3",
+      "affiliation": "Keio University",
+      "country": "JP",
+      "rank": 28,
+      "solved": 5,
+      "penalty": 575,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 141
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 43
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 2,
+          "time": 192
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 49
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 3,
+          "time": 90
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Mulberry Field",
+      "affiliation": "National Institute of Technology, Gunma College",
+      "country": "JP",
+      "rank": 29,
+      "solved": 5,
+      "penalty": 666,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 240
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 29
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 17,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": true,
+          "attempts": 5,
+          "time": 176
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 16
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 125
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "I Love My Life",
+      "affiliation": "Nanyang Technological University",
+      "country": "SG",
+      "rank": 30,
+      "solved": 4,
+      "penalty": 191,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 2,
+          "time": 65
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 20
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 2,
+          "time": 8
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 58
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Blue Goes Green",
+      "affiliation": "國立清華大學",
+      "country": "TW",
+      "rank": 31,
+      "solved": 4,
+      "penalty": 263,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 80
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 25
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 9,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 18
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 3,
+          "time": 100
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "soundscape",
+      "affiliation": "Ritsumeikan University",
+      "country": "JP",
+      "rank": 32,
+      "solved": 4,
+      "penalty": 271,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 153
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 43
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 25
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 50
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Aobayama_GameOver",
+      "affiliation": "Tohoku University",
+      "country": "JP",
+      "rank": 33,
+      "solved": 4,
+      "penalty": 286,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 127
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 33
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 2,
+          "time": 22
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 84
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Aobayama_BlueMountain",
+      "affiliation": "Tohoku University",
+      "country": "JP",
+      "rank": 34,
+      "solved": 4,
+      "penalty": 300,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 170
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 24
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 14
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 72
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "M4ryRose",
+      "affiliation": "Yokohama National University",
+      "country": "JP",
+      "rank": 35,
+      "solved": 4,
+      "penalty": 312,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 3,
+          "time": 161
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 36
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 8,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 20
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 55
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "type-r",
+      "affiliation": "Chiba University",
+      "country": "JP",
+      "rank": 36,
+      "solved": 4,
+      "penalty": 339,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 4,
+          "time": 137
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 36
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 17
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 69
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "OECU_Programming_Circle",
+      "affiliation": "Osaka Electro-Communication University",
+      "country": "JP",
+      "rank": 37,
+      "solved": 4,
+      "penalty": 349,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 2,
+          "time": 205
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 35
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 25
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 64
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Mackee Kick Sign",
+      "affiliation": "Tokyo Online University",
+      "country": "JP",
+      "rank": 38,
+      "solved": 4,
+      "penalty": 352,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 206
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 12
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 37
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 97
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "CtrlZzz",
+      "affiliation": "The University of Electro-Communications",
+      "country": "JP",
+      "rank": 39,
+      "solved": 4,
+      "penalty": 359,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 277
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 24
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 6
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 52
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "nyu-in",
+      "affiliation": "Doshisha University",
+      "country": "JP",
+      "rank": 40,
+      "solved": 4,
+      "penalty": 360,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 4,
+          "time": 189
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 38
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 19
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 54
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "single core",
+      "affiliation": "Kogakuin University",
+      "country": "JP",
+      "rank": 41,
+      "solved": 4,
+      "penalty": 365,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 2,
+          "time": 158
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 39
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 7,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 2,
+          "time": 13
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 95
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "TORA NI TSUBASA",
+      "affiliation": "Meiji University",
+      "country": "JP",
+      "rank": 42,
+      "solved": 4,
+      "penalty": 373,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 154
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 45
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 32
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 3,
+          "time": 102
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "eieiwo",
+      "affiliation": "Shizuoka University",
+      "country": "JP",
+      "rank": 43,
+      "solved": 4,
+      "penalty": 398,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 180
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 22
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 33
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 4,
+          "time": 103
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "NTHU_NiuLai",
+      "affiliation": "國立清華大學",
+      "country": "TW",
+      "rank": 44,
+      "solved": 4,
+      "penalty": 399,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 113
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 45
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 17
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 3,
+          "time": 184
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "PleaseLetUsUseACL",
+      "affiliation": "Nihon University",
+      "country": "JP",
+      "rank": 45,
+      "solved": 4,
+      "penalty": 410,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 2,
+          "time": 264
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 23
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 11
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 72
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Authentic_Grid_Salesman_Problems",
+      "affiliation": "University of Tsukuba",
+      "country": "JP",
+      "rank": 46,
+      "solved": 4,
+      "penalty": 456,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 192
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 45
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 15
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 184
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "public static programming",
+      "affiliation": "Suzuka National College of Technology",
+      "country": "JP",
+      "rank": 47,
+      "solved": 4,
+      "penalty": 483,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 267
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 81
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 35
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 100
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "one_shot_one_hit",
+      "affiliation": "Toyota Technological Institute",
+      "country": "JP",
+      "rank": 48,
+      "solved": 4,
+      "penalty": 489,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 3,
+          "time": 243
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 57
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 31
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 118
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Uni on mind",
+      "affiliation": "Kyushu Institute of Technology",
+      "country": "JP",
+      "rank": 49,
+      "solved": 4,
+      "penalty": 516,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 2,
+          "time": 248
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 32
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 17
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 2,
+          "time": 179
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "corbeau",
+      "affiliation": "Shibaura Institute of Technology",
+      "country": "JP",
+      "rank": 50,
+      "solved": 4,
+      "penalty": 522,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 2,
+          "time": 214
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 2,
+          "time": 47
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 19
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 3,
+          "time": 162
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "ZeroDivision",
+      "affiliation": "Osaka Metropolitan University",
+      "country": "JP",
+      "rank": 51,
+      "solved": 4,
+      "penalty": 739,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 198
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 36
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 20
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 12,
+          "time": 265
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "n0wc0w",
+      "affiliation": "Tokyo University of Agriculture and Technology",
+      "country": "JP",
+      "rank": 52,
+      "solved": 3,
+      "penalty": 198,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 137
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 40
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 21
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "NUbies",
+      "affiliation": "Nagoya University",
+      "country": "JP",
+      "rank": 53,
+      "solved": 3,
+      "penalty": 238,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 28
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 21
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 4,
+          "time": 129
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Schroedingers_cats",
+      "affiliation": "Toyota Technological Institute",
+      "country": "JP",
+      "rank": 54,
+      "solved": 3,
+      "penalty": 243,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 42
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 2,
+          "time": 33
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 1,
+          "time": 148
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "HUS Lotus",
+      "affiliation": "Hokkaido University of Science",
+      "country": "JP",
+      "rank": 55,
+      "solved": 3,
+      "penalty": 246,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 2,
+          "time": 175
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 27
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 24
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "CodeWarriors",
+      "affiliation": "The University of Electro-Communications",
+      "country": "JP",
+      "rank": 56,
+      "solved": 3,
+      "penalty": 253,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 167
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 59
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 27
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "AGUro",
+      "affiliation": "Aoyama Gakuin University",
+      "country": "JP",
+      "rank": 57,
+      "solved": 3,
+      "penalty": 282,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 1,
+          "time": 199
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 67
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 16
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 5,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "Hachi_Oku_Ichi_Nohe_Kosen",
+      "affiliation": "National Institute of Technology, Hachinohe College",
+      "country": "JP",
+      "rank": 58,
+      "solved": 3,
+      "penalty": 376,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 3,
+          "time": 265
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 25
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 46
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 1,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "jiTUSryokushugi",
+      "affiliation": "Tokyo University of Science",
+      "country": "JP",
+      "rank": 59,
+      "solved": 3,
+      "penalty": 471,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 70
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 2,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 2,
+          "time": 63
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": true,
+          "attempts": 9,
+          "time": 158
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "defeat_R",
+      "affiliation": "Kyoto Sangyo University",
+      "country": "JP",
+      "rank": 60,
+      "solved": 3,
+      "penalty": 506,
+      "problems": [
+        {
+          "label": "A",
+          "solved": true,
+          "attempts": 4,
+          "time": 264
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 3,
+          "time": 121
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 1,
+          "time": 21
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 3,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    },
+    {
+      "team": "DEADROCK",
+      "affiliation": "National Institute of Technology, Ishikawa College",
+      "country": "JP",
+      "rank": 61,
+      "solved": 2,
+      "penalty": 122,
+      "problems": [
+        {
+          "label": "A",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "B",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "C",
+          "solved": true,
+          "attempts": 1,
+          "time": 75
+        },
+        {
+          "label": "D",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "E",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "F",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "G",
+          "solved": true,
+          "attempts": 2,
+          "time": 27
+        },
+        {
+          "label": "H",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "I",
+          "solved": false,
+          "attempts": 4,
+          "time": null
+        },
+        {
+          "label": "J",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "K",
+          "solved": false,
+          "attempts": 6,
+          "time": null
+        },
+        {
+          "label": "L",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        },
+        {
+          "label": "M",
+          "solved": false,
+          "attempts": 0,
+          "time": null
+        }
+      ]
+    }
+  ]
+}

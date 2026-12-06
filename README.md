@@ -33,6 +33,7 @@ bun run preview
 | [2026 ICPC 首爾區域賽](https://static.icpckorea.net/2026/regional/scoreboard/)                            | 2026-11-14 | 81   | 13   | 最終 |
 | [2026 ICPC 印尼預賽（INC）](https://competition.binus.ac.id/inc/2026/)                                    | 2026-10-25 | 90   | 12   | 最終 |
 | [2026 ICPC 雅加達區域賽](https://competition.binus.ac.id/contest/public)                                  | 2026-11-29 | 80   | 14   | 最終 |
+| [2026 ICPC 橫濱區域賽](https://icpcsec.firebaseapp.com/standings/)                                        | 2026-12-06 | 61   | 13   | 最終 |
 
 TOPC 採用指定的 Wayback 快照；雖然來源頁面仍顯示 preliminary，依專案擁有者指定視為最終成績。保留完整 178 隊、逐題 AC / 嘗試次數 / 時間，AC 總數為 635；每題 AC 數和所有隊伍的 20 分鐘罰時均已核對。學校英譯統一為中文，不自行合併標點或拼法不同的隊名。
 
@@ -62,7 +63,7 @@ bun run import-scoreboard ./topc.html \
 
 ## 正式資料拆檔
 
-目前共 8 場、1374 筆隊伍成績。正式資料按比賽存放在 `src/data/contests/`，避免每次更新都編輯大型的單一 JSON。`src/data/rankings.json` 僅保存共用設定、別名、國別及 `contestFiles` 清單；`index.ts` 由指令自動產生，供網站與測試共用。這是原始資料的組織方式調整，仍在網站啟動時載入全部比賽，不是按需下載。
+目前共 9 場、1435 筆隊伍成績。正式資料按比賽存放在 `src/data/contests/`，避免每次更新都編輯大型的單一 JSON。`src/data/rankings.json` 僅保存共用設定、別名、國別及 `contestFiles` 清單；`index.ts` 由指令自動產生，供網站與測試共用。這是原始資料的組織方式調整，仍在網站啟動時載入全部比賽，不是按需下載。
 
 瀏覽器的匯入／匯出格式仍是單一完整 Dataset JSON，不受拆檔影響。**請勿直接以匯出的備份覆蓋拆檔清單**，改用：
 
@@ -85,6 +86,8 @@ bun run publish-data ./rankings.json
 Supplementary 保留 `pejuang travel hari rabu`、`Anchovy`、`Hopeless`、`sehari dihidup`、`Bersama Michael membangun negeri`。總 AC 368，各題 AC 數 `[88, 65, 0, 56, 10, 10, 35, 0, 23, 1, 17, 63]`，所有隊伍的 20 分鐘罰時均核對。難度係數先以 `1.00` 作為與 TOPC 相同的中性基準，屬保守人工設定，不宣稱兩場題目難度相同，也不因 Supplementary 只留前五而提高權重。這是印尼國內預賽，並非雅加達區域賽。
 
 雅加達區域賽收錄 BINUS 官方最終榜的 80 隊、37 校、14 題，共 258 次 AC。台灣 8 隊的學校名稱沿用現有中文名稱，銜接各隊的既有戰績。逐隊核對 20 分鐘罰時。雅加達區域賽獨立計入戰力，站點難度留空（未校準）。
+
+橫濱區域賽收錄官方 LiveSite 的 61 隊、42 校、13 題，共 323 次 AC。站點難度設為 `1.65`，保留官方名次並逐隊核對 20 分鐘罰時。台灣 5 隊的學校名稱沿用現有中文名稱，銜接各隊的既有戰績。[官方記分板快照](https://storage.googleapis.com/icpcsec/livesite-feeds/prod/standings.1796543209904.json)
 
 ## 排行榜分頁
 
