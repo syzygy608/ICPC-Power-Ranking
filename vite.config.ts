@@ -9,5 +9,16 @@ export default defineConfig(({ command }) => ({
       useCSSLayers: true,
     }),
   ],
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          // Contest data grows independently of the app and is still loaded at startup.
+          const contest = id.match(/\/src\/data\/contests\/([^/]+)\.json$/);
+          if (contest) return `contest-${contest[1]}`;
+        },
+      },
+    },
+  },
   server: { host: "127.0.0.1" },
 }));
