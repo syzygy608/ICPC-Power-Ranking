@@ -35,6 +35,9 @@ bun run preview
 | [2026 ICPC 雅加達區域賽](https://competition.binus.ac.id/contest/public)                                  | 2026-11-29 | 80   | 14   | 最終 |
 | [2026 ICPC 橫濱區域賽](https://icpcsec.firebaseapp.com/standings/)                                        | 2026-12-06 | 61   | 13   | 最終 |
 | [2026 ICPC 峴港區域賽](https://icpc.vnoi.info/contest/icpc/ranking/)                                    | 2026-12-11 | 136  | 13   | 最終 |
+| [2026 ICPC 雲林區域賽](https://yunlin2026.icpc.tw/) | 2026-12-13 | 110 | 14 | 最終（戰力對照） |
+
+雲林區域賽為最終站的戰力驗證，保留完整官方記分板，設定 `comparePrediction: true`。展開該場戰力對照即可查看賽前戰力分數、預測名次、實際對照名次及差距；預測與對照名次均限定有歷史戰力的參賽隊伍。無歷史紀錄的隊伍保留官方名次，戰力相關欄位留空。雲林站參與主戰力排行、隊伍歷史及學校指數的計算，記分板的預測戰力採用截至比賽前一日的比賽成績。
 
 TOPC 採用指定的 Wayback 快照；雖然來源頁面仍顯示 preliminary，依專案擁有者指定視為最終成績。保留完整 178 隊、逐題 AC / 嘗試次數 / 時間，AC 總數為 635；每題 AC 數和所有隊伍的 20 分鐘罰時均已核對。學校英譯統一為中文，不自行合併標點或拼法不同的隊名。
 
@@ -64,7 +67,7 @@ bun run import-scoreboard ./topc.html \
 
 ## 正式資料拆檔
 
-目前共 10 場、1571 筆隊伍成績。正式資料按比賽存放在 `src/data/contests/`，避免每次更新都編輯大型的單一 JSON。`src/data/rankings.json` 僅保存共用設定、別名、國別及 `contestFiles` 清單；`index.ts` 由指令自動產生，供網站與測試共用。這是原始資料的組織方式調整，仍在網站啟動時載入全部比賽，不是按需下載。
+目前共 11 場、1681 筆隊伍成績，全部用於主戰力計算。正式資料按比賽存放在 `src/data/contests/`，避免每次更新都編輯大型的單一 JSON。`src/data/rankings.json` 僅保存共用設定、別名、國別及 `contestFiles` 清單；`index.ts` 由指令自動產生，供網站與測試共用。這是原始資料的組織方式調整，仍在網站啟動時載入全部比賽，不是按需下載。
 
 瀏覽器的匯入／匯出格式仍是單一完整 Dataset JSON，不受拆檔影響。**請勿直接以匯出的備份覆蓋拆檔清單**，改用：
 

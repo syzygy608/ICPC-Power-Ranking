@@ -63,3 +63,21 @@ test("scoreboards handle contests without results", () => {
   expect(html).toContain("此場比賽尚無隊伍成績");
   expect(html).toContain("0–0 / 0 隊");
 });
+
+test("comparison scoreboards display historical ratings and leave unmatched teams unranked", async () => {
+  const { default: seed } = await import("../src/data");
+  const { validateDataset } = await import("../shared/validation");
+  const data = validateDataset(seed);
+  const c = data.contests.find((contest) => contest.comparePrediction)!;
+  const html = renderToStaticMarkup(
+    <Scoreboard contest={c} aliases={data.aliases} predictionData={data} onSelect={() => {}} />,
+  );
+  expect(html).toContain("已配對 100 / 110 隊");
+  expect(html).toContain("平均名次誤差 12.9 名");
+  expect(html).toContain("官方名次");
+  expect(html).toContain("戰力分數");
+  expect(html).toContain("85.69");
+  expect(html).toContain("+3");
+  expect(html).toContain("—");
+  expect(html).toContain("disabled");
+});

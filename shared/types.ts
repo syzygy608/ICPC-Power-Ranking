@@ -28,6 +28,8 @@ export interface Contest {
   problemCount: number;
   source: string;
   status?: "final" | "preliminary";
+  /** Show a comparison against pre-contest power ratings in the scoreboard. */
+  comparePrediction?: boolean;
   results: Result[];
 }
 export interface Settings {

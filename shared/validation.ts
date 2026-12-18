@@ -35,13 +35,16 @@ export function validateDataset(input: unknown): Dataset {
     settings: raw.version !== 6 ? { ...defaults } : raw.settings,
     contests: (raw.contests as unknown[]).map((c: unknown) => {
       if (!c || typeof c !== "object") fail("比賽資料格式錯誤");
-      const { strength, siteStats, weight, ...record } = c as Record<
+      const { strength, siteStats, weight, comparisonOnly, ...record } = c as Record<
         string,
         unknown
       >;
       const inferredCountry = contestCountry(record);
       return {
         ...record,
+        ...(comparisonOnly !== undefined && record.comparePrediction === undefined
+          ? { comparePrediction: comparisonOnly }
+          : {}),
         difficulty: record.difficulty ?? null,
         // Some legacy DOMjudge exports only say "foreign" per row.  For a
         // clearly single-country contest, retain the useful country context.
@@ -93,6 +96,8 @@ export function validateDataset(input: unknown): Dataset {
   for (const c of d.contests) {
     if (!text(c.id) || ids.has(c.id)) fail("比賽 ID 不可重複或留空");
     ids.add(c.id);
+    if (c.comparePrediction !== undefined && typeof c.comparePrediction !== "boolean")
+      fail("無效的戰力對照設定");
     if (c.status !== undefined && !["final", "preliminary"].includes(c.status))
       fail("無效的成績狀態");
     if (

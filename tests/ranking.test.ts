@@ -476,7 +476,7 @@ describe("published data integrity", () => {
       const teams = ranked.filter((t) => t.team === name && t.country === "TW");
       expect(teams).toHaveLength(1);
       expect(new Set(teams[0].history.map((h) => h.contest.id))).toEqual(
-        new Set(["seoul-regional-2026", "ncpc-2026-final", "topc-2026"]),
+        new Set(["yunlin-regional-2026", "seoul-regional-2026", "ncpc-2026-final", "topc-2026"]),
       );
     }
     const korea = ranked.filter(
@@ -599,10 +599,11 @@ describe("published data integrity", () => {
       ),
     ).toEqual([102, 62, 20, 28, 0, 8, 0, 8, 2, 19, 0, 0, 0, 1]);
   });
-  test("YajuKingFlag combines Jakarta, TOPC and NCPC histories", () => {
+  test("YajuKingFlag combines Yunlin, Jakarta, TOPC and NCPC histories", () => {
     const yaju = rankTeams(d).find((t) => t.team === "YajuKingFlag")!;
-    expect(yaju.count).toBe(3);
+    expect(yaju.count).toBe(4);
     expect(yaju.history.map((h) => [h.contest.id, h.result.solved])).toEqual([
+      ["yunlin-regional-2026", 10],
       ["jakarta-regional-2026", 8],
       ["ncpc-2026-final", 8],
       ["topc-2026", 10],

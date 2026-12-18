@@ -10,19 +10,6 @@ import contest6 from "./contests/indonesia-preliminary-2026.json";
 import contest7 from "./contests/jakarta-regional-2026.json";
 import contest8 from "./contests/yokohama-regional-2026.json";
 import contest9 from "./contests/danang-regional-2026.json";
+import contest10 from "./contests/yunlin-regional-2026.json";
 const { contestFiles, ...config } = manifest;
-export default {
-  ...config,
-  contests: [
-    contest0,
-    contest1,
-    contest2,
-    contest3,
-    contest4,
-    contest5,
-    contest6,
-    contest7,
-    contest8,
-    contest9,
-  ],
-};
+export default { ...config, contests: [contest0, contest1, contest2, contest3, contest4, contest5, contest6, contest7, contest8, contest9, contest10] };

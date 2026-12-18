@@ -319,6 +319,17 @@ export default function App() {
                   了解評分方式 <Icon name="arrow" size={16} />
                 </button>
               </section>
+              {data.contests.some((c) => c.comparePrediction) && (
+                <div {...stylex.props(ui.notice, layout.draftNotice)}>
+                  <span {...stylex.props(layout.draftText)}>最終站戰力驗證 · {data.contests.filter((c) => c.comparePrediction).map((c) => c.name).join("、")}</span>
+                  <button
+                    {...stylex.props(ui.button, ui.textButton, layout.draftButton)}
+                    onClick={() => navigate("contests")}
+                  >
+                    查看戰力對照 <Icon name="arrow" size={16} />
+                  </button>
+                </div>
+              )}
               <div {...stylex.props(ui.sectionHeading)}>
                 <h2 {...stylex.props(ui.heading)}>月桂殿堂</h2>
                 <span {...stylex.props(ui.muted)}>
@@ -775,6 +786,7 @@ export default function App() {
                         <p {...stylex.props(ui.paragraph, ui.muted)}>
                           {c.results.length} 隊 · {c.problemCount} 題 ·{" "}
                           {c.status === "preliminary" ? "暫定成績" : "最終成績"}
+                          {c.comparePrediction && " · 賽前戰力對照"}
                         </p>
                       </div>
                       <div {...stylex.props(panels.contestActions)}>
@@ -814,6 +826,7 @@ export default function App() {
                     <ContestScoreboard
                       contest={c}
                       aliases={data.aliases}
+                      predictionData={data}
                       onSelect={setSelected}
                     />
                   </section>

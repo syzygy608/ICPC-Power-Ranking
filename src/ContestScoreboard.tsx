@@ -10,6 +10,7 @@ export interface ScoreboardProps {
   contest: Contest;
   aliases: Dataset["aliases"];
   onSelect: (id: string) => void;
+  predictionData?: Dataset;
 }
 
 export default function ContestScoreboard(props: ScoreboardProps) {
@@ -20,7 +21,9 @@ export default function ContestScoreboard(props: ScoreboardProps) {
       onToggle={(event) => setOpen(event.currentTarget.open)}
     >
       <summary {...stylex.props(ui.summary, panels.scoreboardSummary)}>
-        {open ? "收合逐題記分板" : "展開逐題記分板"}
+        {props.contest.comparePrediction
+          ? (open ? "收合戰力對照與記分板" : "展開戰力對照與記分板")
+          : (open ? "收合逐題記分板" : "展開逐題記分板")}
       </summary>
       {open && (
         <Suspense

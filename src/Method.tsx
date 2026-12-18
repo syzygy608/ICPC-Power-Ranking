@@ -21,6 +21,9 @@ export default function Method({
           站點難度計分。 穩定度獨立顯示且最多只占
           5%；單站也能充分反映實力。各站內先平均各場，再讓各站等權。
         </p>
+        <p {...stylex.props(ui.paragraph, panels.copy)}>
+          雲林區域賽納入隊伍與學校戰力。該場記分板以比賽前一日的歷史成績計算預測戰力，再與官方最終名次對照。
+        </p>
         <div {...stylex.props(panels.formula)}>
           戰力 = 100 × [{performanceWeight}% × Performance
           <br />+ {stabilityWeight}% × Stable

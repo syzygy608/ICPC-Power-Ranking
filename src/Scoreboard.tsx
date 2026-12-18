@@ -3,6 +3,7 @@ import * as stylex from "@stylexjs/stylex";
 import { ui } from "./styles/ui";
 import { countryTint, tables } from "./styles/tables";
 import { useMemo, useRef } from "react";
+import { compareContest } from "../shared/comparison";
 import { canonicalResult } from "../shared/ranking";
 import Pagination, { usePagination } from "./Pagination";
 import type { ScoreboardProps } from "./ContestScoreboard";
@@ -11,6 +12,7 @@ export default function Scoreboard({
   contest,
   aliases,
   onSelect,
+  predictionData,
 }: ScoreboardProps) {
   // Sort only the expanded contest, and create cells only for its current page.
   const results = useMemo(
@@ -20,6 +22,18 @@ export default function Scoreboard({
       ),
     [contest.results],
   );
+  const comparison = useMemo(
+    () =>
+      contest.comparePrediction && predictionData
+        ? compareContest(contest, predictionData)
+        : null,
+    [contest, predictionData],
+  );
+  const meanRankError = comparison?.size
+    ? [...comparison.values()].reduce(
+        (sum, match) => sum + Math.abs(match.difference), 0,
+      ) / comparison.size
+    : null;
   const resultsRef = useRef<HTMLDivElement>(null);
   const pagination = usePagination(results.length);
   const problems = Array.from({ length: contest.problemCount }, (_, i) =>
@@ -27,10 +41,22 @@ export default function Scoreboard({
   );
   return (
     <div>
+      {comparison && (
+        <p {...stylex.props(ui.paragraph, ui.muted)}>
+          賽前戰力（截至比賽前一日）。已配對 {comparison.size} / {results.length} 隊。
+          {meanRankError !== null && `平均名次誤差 ${meanRankError.toFixed(1)} 名。`}
+          預測及對照名次皆以有歷史戰力的參賽隊伍計算；名次差為預測減實際，正值代表超出預期。
+          未配對隊伍顯示「—」。
+        </p>
+      )}
       <p {...stylex.props(tables.swipeHint)}>左右滑動查看各題</p>
       <div {...stylex.props(tables.scroll)} ref={resultsRef}>
         <FixedTable
-          widths={[56, 222, 58, 84, ...problems.map(() => 68)]}
+          widths={[
+            comparison ? 88 : 56, 222, 58, 84,
+            ...(comparison ? [120, 100, 100, 88] : []),
+            ...problems.map(() => 68),
+          ]}
           flexibleColumn={1}
           label={`${contest.name}逐題記分板`}
         >
@@ -40,7 +66,7 @@ export default function Scoreboard({
                 {...stylex.props(tables.head, tables.scoreboardCell)}
                 scope="col"
               >
-                #
+                {comparison ? "官方名次" : "#"}
               </th>
               <th
                 {...stylex.props(
@@ -64,6 +90,9 @@ export default function Scoreboard({
               >
                 Penalty
               </th>
+              {comparison && ["賽前戰力分數", "預測名次", "對照名次", "名次差"].map((label) => (
+                <th key={label} scope="col" {...stylex.props(tables.head, tables.scoreboardCell)}>{label}</th>
+              ))}
               {problems.map((label) => (
                 <th
                   {...stylex.props(tables.head, tables.scoreboardCell)}
@@ -98,6 +127,7 @@ export default function Scoreboard({
                       ui.textButton,
                       tables.teamButton,
                     )}
+                    disabled={comparison !== null && !comparison.has(r)}
                     onClick={() => onSelect(canonicalResult(r, aliases))}
                     title={r.team}
                   >
@@ -118,6 +148,17 @@ export default function Scoreboard({
                 <td {...stylex.props(tables.cell, tables.scoreboardCell)}>
                   {r.penalty}
                 </td>
+                {comparison && (() => {
+                  const match = comparison.get(r);
+                  return [
+                    match?.team.rating.toFixed(2) ?? "—",
+                    match?.predictedRank ?? "—",
+                    match?.actualRank ?? "—",
+                    match ? `${match.difference > 0 ? "+" : ""}${match.difference}` : "—",
+                  ].map((value, i) => (
+                    <td key={i} {...stylex.props(tables.cell, tables.scoreboardCell)}>{value}</td>
+                  ));
+                })()}
                 {problems.map((label, j) => {
                   const p = r.problems[j];
                   return (
